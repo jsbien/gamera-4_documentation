@@ -1,0 +1,5 @@
+# prevent "Internet Archive" from mirroring orphaned versons of everything
+User-agent: ia_archiver
+Disallow: /
+
+
